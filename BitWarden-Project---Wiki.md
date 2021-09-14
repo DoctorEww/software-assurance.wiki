@@ -1,6 +1,6 @@
-BitWarden Desktop Application - A Secure Systems Review
+**###BitWarden Desktop Application - A Secure Systems Review**
 
-Contents:
+**Contents:**
 - Project Description
 - Team Motivation
 - Hypothetical Operating Environment
