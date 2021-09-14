@@ -1,6 +1,6 @@
-### **BitWarden Desktop Application - A Secure Systems Review**
+### **The BitWarden Desktop Application - A Secure Systems Review**
 
-**Contents:**
+### **Contents:**
 - [Project Description](https://github.com/DoctorEww/software-assurance/wiki/Project-Description)
 - [Team Motivation](https://github.com/DoctorEww/software-assurance/wiki/Team-Motivation)
 - [Hypothetical Operating Environment](https://github.com/DoctorEww/software-assurance/wiki/Hypothetical-Operation-Environment)
