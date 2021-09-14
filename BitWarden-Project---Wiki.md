@@ -7,7 +7,7 @@
 - [Systems Engineering Diagram](https://github.com/DoctorEww/software-assurance/blob/main/Engineering%20View.jpg)
 - Perceived Threats
 - Security Features
-- Licensing Information
+- [Licensing Information](https://github.com/DoctorEww/software-assurance/wiki/Licensing-Information)
 - Contribution
 - [Security Related History](https://github.com/DoctorEww/software-assurance/wiki/Security-Related-History)
 
