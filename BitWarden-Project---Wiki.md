@@ -1,4 +1,4 @@
-**###BitWarden Desktop Application - A Secure Systems Review**
+### **BitWarden Desktop Application - A Secure Systems Review**
 
 **Contents:**
 - Project Description
