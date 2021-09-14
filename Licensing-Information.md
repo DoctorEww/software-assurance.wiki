@@ -1,0 +1,3 @@
+### Overview
+
+Bitwarden Desktop is licensed under the [GNU General Public License v3.0](https://github.com/bitwarden/desktop/blob/master/LICENSE.txt). This license allows: commercial use, distribution, modification, patent use, and private use. To do any of these, one must include this license and copyright notice, state any changes made to licensed product, disclose the source code when distributing the licensed material, and use the exact same license. Finally, this license contains a limitation of liability and no warranty. More information about this license can be found [here](https://www.gnu.org/licenses/gpl-3.0.en.html). 
