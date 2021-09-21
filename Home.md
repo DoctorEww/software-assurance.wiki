@@ -4,7 +4,7 @@
 - [Project Description](https://github.com/DoctorEww/software-assurance/wiki/Project-Description)
 - [Team Motivation](https://github.com/DoctorEww/software-assurance/wiki/Team-Motivation)
 - [Hypothetical Operating Environment](https://github.com/DoctorEww/software-assurance/wiki/Hypothetical-Operation-Environment)
-- [Systems Engineering Diagram](https://github.com/DoctorEww/software-assurance/blob/main/EngineeringView.jpg)
+- [Systems Engineering View](https://github.com/DoctorEww/software-assurance/wiki/Systems-Engineering-View)
 - [Perceived Threats](https://github.com/DoctorEww/software-assurance/wiki/Percieved-Threats)
 - [Security Features](https://github.com/DoctorEww/software-assurance/wiki/Security-Features)
 - [Licensing Information](https://github.com/DoctorEww/software-assurance/wiki/Licensing-Information)
