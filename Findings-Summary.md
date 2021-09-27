@@ -1,14 +1,14 @@
-## Findings Summary
+### Findings Summary
 
-### 1 - Introduction
+**1 - Introduction**
 
 As a password manager meant to increase the security of user systems, the essential interactions carried out within the BitWarden Desktop Application by users within the password management system must be appropriately understood. Should these essential interactions be improperly understood, the likelihood of embedded security flaws becomes significant. Toward the goal of better comprehending the threats posed to the BitWarden Desktop Applications we chose the following five essential interactions for the development of security requirements: (1) Login to a BitWarden account, (2) Export a BitWarden vault, (3) Use the password generator within the BitWarden desktop application, (4) Send a secure text from one user to another, and (5) Add a member to a BitWarden Group.
 
-### 2 - Commonalities
+**2 - Commonalities**
 
 In working through the above stated use/misuse case scenarios, we quickly recognized a number of consistently important security requirements within the Bitwarden Desktop Software. These include: weak crypto attacks, network eavesdropping, malicious input, and improperly formed input from users. The mitigations and preventions for each of these common elements include: the use of strong cryptographic functions, the encryption of data both at rest and in motion, input validation and sanitization, and enforced code signing.
 
-### 3 - Use Case Summaries
+**3 - Use Case Summaries**
 
 The findings of each use case are included below.
 
@@ -37,3 +37,16 @@ Send Text summary here
 **3.5 - Add Member to Group**
 
 Add member summary here
+
+### OSS Project Documentation Review
+
+Review OSS project documentation for security-related configuration and installation issues. Summarize your observations.
+
+### Reflection
+
+While the timeline for this assignment was laborious, the team worked well together in arranging meetings, dividing up tasks, and working together to flesh out ideas. In the initial phases, as we planned out speculated duties and requirements, we chose to develop use cases separately then merge them together and refine each case. As the project progressed, however, we discovered that working individually in this portion of the assignment was less effective. Upon this realization, we pivoted to a more unified approach to developing use and misuse case diagrams and split up for the documentation tasks later on.
+
+Though the amount of work needed to effectively complete this assignment was significant, each member carried out the tasks they were given to the best of their abilities, all the while providing good, high quality of feedback and corrective input to ensure that the team stayed on the correct course moving forward. While there were failures in the initial approach to use case diagramming, the team’s corrective response quickly evened out the course and helped keep the team on track to meet the deadline. 
+
+After carrying out this exercise, our team can confidently state that each member effectively met their objectives, good, corrective feedback occurred regularly, the strengths of each team member helped the team as a whole to reach the objectives required by this project, and the overall progress of the work was steady, high quality, and productive.
+
